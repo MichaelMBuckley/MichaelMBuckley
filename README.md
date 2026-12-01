@@ -19,8 +19,16 @@ This portfolio documents end-to-end analytics projects, including:
 
 ## Featured Projects
 
-Projects will be added here as the portfolio develops.
+### [World Bank Supplier Procurement Analytics](https://github.com/MichaelMBuckley/world-bank-suppliers)
 
+End-to-end business intelligence solution analyzing $2.66 billion in procurement contract value across 3,584 contract awards and 2,276 suppliers.
+
+**Technologies:** SQL Server | Dimensional Modeling | Power Query | DAX | Power BI
+
+**Project Resources:**
+- [Live Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZGNiYWMxYzctYzVjNy00Mzg0LTliYjEtNzJiOWE3MTczYzRmIiwidCI6IjY1MTA0NDc2LTA4ZDUtNDg1YS1hNDkwLTBlMWE1NmQ3NzI4MiIsImMiOjZ9)
+- [Project Documentation & SQL Implementation](https://github.com/MichaelMBuckley/world-bank-suppliers)
+- [Official Release v1.0.0](https://github.com/MichaelMBuckley/world-bank-suppliers/releases/tag/v1.0.0)
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/michael-m-buckley/
